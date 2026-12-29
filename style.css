@@ -1,0 +1,66 @@
+body{
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    margin: 0;
+}
+
+.container{
+    background-color: #1f1f1f;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+
+    width: 300px;
+
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
+}
+
+h1{
+    margin-bottom: 10px;
+}
+
+.instruction{
+    margin-bottom: 20px;
+}
+
+input{
+    width: 80%;
+    padding: 10px;
+
+    border: none;
+    border-radius: 5px;
+
+    margin-bottom: 15px;
+}
+
+button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    margin: 5px;
+    font-size: 15px;
+}
+
+#guessBtn{
+    background-color: #4caf50;
+    color: white;
+}
+
+#restartBtn{
+    background-color: #2196f3;
+    color: white;
+}
+
+#message{
+    margin-top: 20px;
+}
